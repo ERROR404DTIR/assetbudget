@@ -43,3 +43,9 @@ Include a regression test for every new behavior. Keep command output and JSON f
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+## More from ERROR404DT
+
+Explore more developer tools, experiments, and projects at [error404dt.ir](https://error404dt.ir).
